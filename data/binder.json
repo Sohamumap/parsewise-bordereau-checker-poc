@@ -1,0 +1,16 @@
+{
+ "id": "B0621-DEMO-2026",
+ "period": {"start": "2026-01-01", "end": "2026-12-31", "clause": "Schedule item 3 (period)"},
+ "territory_clause": "Schedule item 5 (territorial limits)",
+ "class_clause": "Schedule item 6 (classes of business)",
+ "territories": {
+  "England": {"aggregate_cap": 25000000, "clause": "Schedule item 9 (aggregate limits)"},
+  "Wales": {"aggregate_cap": 5000000, "clause": "Schedule item 9 (aggregate limits)"},
+  "Scotland": {"aggregate_cap": 8000000, "clause": "Schedule item 9 (aggregate limits)"}
+ },
+ "classes": {
+  "Commercial property": {"max_sum_insured": 5000000, "min_rate_per_mille": 1.2, "clause": "Schedule item 7.1"},
+  "Unoccupied property": {"max_sum_insured": 1000000, "min_rate_per_mille": 3.0, "clause": "Schedule item 7.2"},
+  "Shop and office": {"max_sum_insured": 2000000, "min_rate_per_mille": 1.5, "clause": "Schedule item 7.3"}
+ }
+}
